@@ -30,5 +30,6 @@ A modern, responsive personal portfolio website built with HTML5 and CSS Grid, f
 
 ## Links
 
-* **Live Website:** [View Live Website] 
+* **Live Website:** [View Live Website] https://anshika-2026.github.io/WEB-DEV-Assignment-3/Assignment%203/index.html
+
 
